@@ -2,4 +2,7 @@ node_modules/
 dist/
 *.local
 
-config.bat
+# restored: rules the malware removed
+.env
+.env.*
+!.env.example
